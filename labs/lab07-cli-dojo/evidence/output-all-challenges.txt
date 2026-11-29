@@ -205,7 +205,151 @@ OneDrive.Sync.Service.exe    12172 Console                    1     13,044 K
 1071 C:\dojo\backup\app.log
 1071 C:\dojo\logs\app.log
 ===== #20 ===== 
+Run 1: 1, Run 2: 1, Run 3: 2, Run 4: 0 
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Sunday, November 29, 2026 10:37:35 PM
+   Source : C:\dojo\logs\
+     Dest : C:\dojo\backup\logs\
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /PURGE /MIR /R:1000000 /W:30 
+
+------------------------------------------------------------------------------
+
+	  New Dir          1	C:\dojo\logs\
+	    New File  		    1071	app.log
+100%  
+	  New Dir          0	C:\dojo\logs\old\
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :         2         2         0         0         0         0
+   Files :         1         1         0         0         0         0
+   Bytes :     1.0 k     1.0 k         0         0         0         0
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+   Ended : Sunday, November 29, 2026 10:37:35 PM
+
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Sunday, November 29, 2026 10:37:35 PM
+   Source : C:\dojo\logs\
+     Dest : C:\dojo\backup\logs\
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /PURGE /MIR /R:1000000 /W:30 
+
+------------------------------------------------------------------------------
+
+	                   2	C:\dojo\logs\
+	    New File  		       8	extra.txt
+100%  
+	                   0	C:\dojo\logs\old\
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :         2         0         2         0         0         0
+   Files :         2         1         1         0         0         0
+   Bytes :     1.0 k         8     1.0 k         0         0         0
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+
+
+   Speed :               4,000 Bytes/sec.
+   Speed :               0.229 MegaBytes/min.
+   Ended : Sunday, November 29, 2026 10:37:35 PM
+
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Sunday, November 29, 2026 10:37:35 PM
+   Source : C:\dojo\logs\
+     Dest : C:\dojo\backup\logs\
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /PURGE /MIR /R:1000000 /W:30 
+
+------------------------------------------------------------------------------
+
+	                   1	C:\dojo\logs\
+	  *EXTRA File 		       8	extra.txt
+	                   0	C:\dojo\logs\old\
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :         2         0         2         0         0         0
+   Files :         1         0         1         0         0         1
+   Bytes :     1.0 k         0     1.0 k         0         0         8
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+   Ended : Sunday, November 29, 2026 10:37:35 PM
+
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Sunday, November 29, 2026 10:37:35 PM
+   Source : C:\dojo\logs\
+     Dest : C:\dojo\backup\logs\
+
+    Files : *.*
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /PURGE /MIR /R:1000000 /W:30 
+
+------------------------------------------------------------------------------
+
+	                   1	C:\dojo\logs\
+	                   0	C:\dojo\logs\old\
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :         2         0         2         0         0         0
+   Files :         1         0         1         0         0         0
+   Bytes :     1.0 k         0     1.0 k         0         0         0
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+   Ended : Sunday, November 29, 2026 10:37:35 PM
+
+===== #20 ===== 
 Run 1: 1 
 Run 2: 1 
 Run 3: 2 
 Run 4: 0 
+===== #17 (redo) ===== 
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+svchost.exe                    944 Services                   0     12,068 K
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+svchost.exe                    944 Services                   0     12,076 K
+===== #06 (redo) ===== 
+   IPv4 Address. . . . . . . . . . . : 192.168.64.4(Preferred) 
+   Default Gateway . . . . . . . . . : fe80::8047:15ff:fe6c:4766%12
+                                       192.168.64.1
+   DNS Servers . . . . . . . . . . . : fe80::8047:15ff:fe6c:4766%12
+                                       192.168.64.1
+===== #18 (redo) ===== 
+
+Pinging dojo.test [127.0.0.1] with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 1, Received = 1, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+Ping request could not find host dojo.test. Please check the name and try again.
