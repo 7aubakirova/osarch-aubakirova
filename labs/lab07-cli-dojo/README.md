@@ -7,7 +7,7 @@ Date: 29.11.2026
 
 ## What I did
 
-```cmd
+cmd
 mkdir C:\dojo\logs
 for /l %i in (1,1,30) do @echo INFO user%i login ok >> C:\dojo\logs\app.log
 for /l %i in (1,1,7) do @echo ERROR disk quota exceeded for user%i >> C:\dojo\logs\app.log
