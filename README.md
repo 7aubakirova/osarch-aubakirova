@@ -10,15 +10,15 @@
 
 | # | Topic | Folder | Status |
 |---|-------|--------|--------|
-| 0 | Inventory your own machine | [labs/lab00-inventory](labs/lab00-inventory) | |
-| 1 | Your first virtual machine | [labs/lab01-first-vm](labs/lab01-first-vm) | |
-| 2 | A Windows guest, and a network | [labs/lab02-windows-vm](labs/lab02-windows-vm) | |
-| 3 | Teardown | [labs/lab03-teardown](labs/lab03-teardown) | |
-| 4 | Partition, mirror, fail, recover | [labs/lab04-storage](labs/lab04-storage) | |
-| 5 | Encoding forensics | [labs/lab05-encoding](labs/lab05-encoding) | |
-| 6 | Live processes and memory pressure | [labs/lab06-processes](labs/lab06-processes) | |
-| 7 | CLI dojo | [labs/lab07-cli-dojo](labs/lab07-cli-dojo) | |
-| 8 | Bandit and your first bash script | [labs/lab08-bandit](labs/lab08-bandit) | |
+| 0 | Inventory your own machine | [labs/lab00-inventory](labs/lab00-inventory) |done |
+| 1 | Your first virtual machine | [labs/lab01-first-vm](labs/lab01-first-vm) | done|
+| 2 | A Windows guest, and a network | [labs/lab02-windows-vm](labs/lab02-windows-vm) | done|
+| 3 | Teardown | [labs/lab03-teardown](labs/lab03-teardown) | done|
+| 4 | Partition, mirror, fail, recover | [labs/lab04-storage](labs/lab04-storage) |done |
+| 5 | Encoding forensics | [labs/lab05-encoding](labs/lab05-encoding) |done |
+| 6 | Live processes and memory pressure | [labs/lab06-processes](labs/lab06-processes) |done |
+| 7 | CLI dojo | [labs/lab07-cli-dojo](labs/lab07-cli-dojo) |done |
+| 8 | Bandit and your first bash script | [labs/lab08-bandit](labs/lab08-bandit) | done|
 | 9 | Help-system scavenger hunt | [labs/lab09-powershell-help](labs/lab09-powershell-help) | |
 | 10 | The fleet report | [labs/lab10-pipeline](labs/lab10-pipeline) | |
 | 11 | One tool, two shells | [labs/lab11-two-shells](labs/lab11-two-shells) | |
