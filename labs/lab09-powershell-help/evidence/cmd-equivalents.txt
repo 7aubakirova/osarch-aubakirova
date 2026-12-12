@@ -1,9 +1,4 @@
-=== Q1: stop service === 
-[SC] OpenService FAILED 123:
-
-The filename, directory name, or volume label syntax is incorrect.
-
-=== Q3: subfolders and depth === 
+=== Q3: subfolders and depth ===
 Displays a list of files and subdirectories in a directory.
 
 DIR [drive:][path][filename] [/A[[:]attributes]] [/B] [/C] [/D] [/L] [/N]
@@ -45,10 +40,12 @@ DIR [drive:][path][filename] [/A[[:]attributes]] [/B] [/C] [/D] [/L] [/N]
 
 Switches may be preset in the DIRCMD environment variable.  Override
 preset switches by prefixing any switch with - (hyphen)--for example, /-W.
-=== Q6: last 10 lines === 
+
+=== Q6: last 10 lines of a text file ===
 Displays the contents of a text file or files.
 
 TYPE [drive:][path]filename
+
 Displays output one screen at a time.
 
 MORE [/E [/C] [/P] [/S] [/Tn] [+n]] < [drive:][path]filename
@@ -86,3 +83,36 @@ MORE /E [/C] [/P] [/S] [/Tn] [+n] [files]
     ?       Show help line
     <space> Display next page
     <ret>   Display next line
+
+=== Q10: check if TCP port on remote host is open ===
+Displays protocol statistics and current TCP/IP network connections.
+
+NETSTAT [-a] [-b] [-e] [-f] [-i] [-n] [-o] [-p proto] [-r] [-s] [-t] [-x] [-y] [interval]
+
+  -a            Displays all connections and listening ports.
+  -b            Displays the executable involved in creating each connection or
+                listening port.
+  -e            Displays Ethernet statistics. This may be combined with the -s
+                option.
+  -f            Displays Fully Qualified Domain Names (FQDN) for foreign
+                addresses.
+  -i            Displays the time spent by a TCP connection in its current state.
+  -n            Displays addresses and port numbers in numerical form.
+  -o            Displays the owning process ID associated with each connection.
+  -p proto      Shows connections for the protocol specified by proto; proto
+                may be any of: TCP, UDP, TCPv6, or UDPv6.  If used with the -s
+                option to display per-protocol statistics, proto may be any of:
+                IP, IPv6, ICMP, ICMPv6, TCP, TCPv6, UDP, or UDPv6.
+  -r            Displays the routing table.
+  -s            Displays per-protocol statistics.  By default, statistics are
+                shown for IP, IPv6, ICMP, ICMPv6, TCP, TCPv6, UDP, and UDPv6;
+                the -p option may be used to specify a subset of the default.
+  -t            Displays the current connection offload state.
+  -x            Displays NetworkDirect connections, listeners, and shared
+                endpoints.
+  -y            Displays the TCP connection template for all connections.
+                Cannot be combined with the other options.
+  interval      Redisplays selected statistics, pausing interval seconds
+                between each display.  Press CTRL+C to stop redisplaying
+                statistics.  If omitted, netstat will print the current
+                configuration information once.
