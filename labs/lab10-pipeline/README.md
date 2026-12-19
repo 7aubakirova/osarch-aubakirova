@@ -1,24 +1,18 @@
-# Lab 10 — The fleet report
+# Lab 10 — The Fleet Report
 
-Pair:                     Driver first half:
-Machine:
-Date:
+Отчёт по парку машин: сбор живых данных системы, очистка и объединение с таблицей сотрудников (`staff-fixed.csv`), экспорт в чистый CSV и сгруппированный HTML-отчёт.
 
-## What I did
+## Структура проекта
 
-Steps, with commands in code blocks. Not prose about the steps.
-
-```
-<command>
-<output, trimmed>
-```
-
-## Result
-
-## What did not work the first time
-
-At least one thing. What I saw, what it turned out to be, what I did about it.
-
-## Evidence
-
-- [evidence/](evidence/) — one line per file on what it proves
+```text
+labs/lab10-pipeline/
+├── README.md
+├── input/
+│   └── staff-fixed.csv
+├── scripts/
+│   └── Get-FleetReport.ps1
+├── output/
+│   ├── fleet-clean.csv
+│   └── fleet-report.html
+└── evidence/
+    └── (скриншоты запуска скрипта и открытого HTML-отчёта)
