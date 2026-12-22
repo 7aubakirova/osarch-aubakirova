@@ -1,0 +1,53 @@
+=== PowerShell tool: disk ===
+
+Name Used (GB) Free (GB) Provider   Root                                                      CurrentLocation
+---- --------- --------- --------   ----                                                      ---------------
+C        26.38     36.75 FileSystem C:\                                 Users\Samira\Desktop\lab11-two-shells
+D         4.90      0.00 FileSystem D:\                                                                      
+E         0.13      0.00 FileSystem E:\                                                                      
+Temp     26.38     36.75 FileSystem C:\Users\Samira\AppData\Local\Temp\                                      
+Z        26.38     36.75 FileSystem \\localhost@9843\DavWWWRoot                                              
+
+=== PowerShell tool: largest (C:\Windows\System32\drivers) ===
+
+FullName                                  Length
+--------                                  ------
+C:\Windows\System32\drivers\dxgkrnl.sys  4882872
+C:\Windows\System32\drivers\gm.dls       3440660
+C:\Windows\System32\drivers\ntfs.sys     3383224
+C:\Windows\System32\drivers\tcpip.sys    3322784
+C:\Windows\System32\drivers\refs.sys     3087280
+C:\Windows\System32\drivers\storport.sys 2281376
+C:\Windows\System32\drivers\bthport.sys  2149888
+C:\Windows\System32\drivers\http.sys     1723832
+C:\Windows\System32\drivers\ndis.sys     1509808
+C:\Windows\System32\drivers\dxgmms2.sys  1091512
+
+=== PowerShell tool: log ===
+
+TimeCreated              Id LevelDisplayName ProviderName
+-----------              -- ---------------- ------------
+12/22/2026 12:26:15 PM   16 Information      Microsoft-Windows-Kernel-General
+12/22/2026 12:26:13 PM   16 Information      Microsoft-Windows-Kernel-General
+12/22/2026 12:26:11 PM 7040 Information      Service Control Manager
+12/22/2026 12:26:10 PM   15 Error            TPM
+12/22/2026 12:26:10 PM   15 Error            TPM
+12/22/2026 12:26:10 PM   15 Error            TPM
+12/22/2026 12:26:10 PM   15 Error            TPM
+12/22/2026 12:26:10 PM   15 Error            TPM
+12/22/2026 12:26:10 PM   15 Error            TPM
+12/22/2026 12:26:04 PM 7001 Information      Microsoft-Windows-Winlogon
+12/22/2026 12:26:01 PM   15 Error            TPM
+12/22/2026 12:26:01 PM   15 Error            TPM
+12/22/2026 12:26:01 PM 1025 Information      Microsoft-Windows-TPM-WMI
+12/22/2026 12:26:01 PM 1282 Information      Microsoft-Windows-TPM-WMI
+12/22/2026 12:26:01 PM   15 Error            TPM
+12/22/2026 12:26:01 PM   15 Error            TPM
+12/22/2026 12:26:01 PM   15 Error            TPM
+12/22/2026 12:26:01 PM   15 Error            TPM
+12/22/2026 12:26:01 PM   18 Information      TPM
+12/22/2026 12:25:58 PM 1038 Information      Microsoft-Windows-TPM-WMI
+
+=== PowerShell tool: users ===
+ USERNAME              SESSIONNAME        ID  STATE   IDLE TIME  LOGON TIME
+>samira                console             1  Active      none   12/22/2026 12:26 PM

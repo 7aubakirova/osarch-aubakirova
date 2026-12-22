@@ -1,0 +1,13 @@
+=== Get-ScheduledTask ===
+
+TaskPath                                       TaskName                          State
+--------                                       --------                          -----
+\                                              Lab11-Disk                        Ready
+
+=== Get-ScheduledTaskInfo ===
+
+TaskName       : Lab11-Disk
+LastRunTime    : 12/22/2026 12:29:46 PM
+LastTaskResult : 0
+NextRunTime    : 12/22/2026 12:34:46 PM
+

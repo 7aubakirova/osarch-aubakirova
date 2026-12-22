@@ -1,0 +1,16 @@
+=== PowerShell bad input: unknown action ===
+Write-Error: C:\Users\Samira\Desktop\lab11-two-shells\scripts\tool.ps1:70
+Line |
+  70 |      Invoke-Action -Choice $Action -TargetPath $Path
+     |      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Unknown entry 'bogus'. Use: 1|disk, 2|largest [path], 3|log, or 4|users.
+
+exit code: 2
+=== PowerShell bad input: missing path ===
+Write-Error: C:\Users\Samira\Desktop\lab11-two-shells\scripts\tool.ps1:45
+Line |
+  45 |  …     { $_ -in '2','largest' } { Show-Largest -TargetPath $TargetPath }
+     |                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Directory 'C:\no\such\path' does not exist. Provide a valid folder path.
+
+exit code: 2
