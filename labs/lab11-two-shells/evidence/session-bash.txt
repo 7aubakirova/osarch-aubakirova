@@ -1,0 +1,51 @@
+=== bash tool: disk ===
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              326M  1.4M  325M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   30G  6.6G   22G  24% /
+tmpfs                              814M     0  814M   0% /dev/shm
+efivarfs                           256K   17K  240K   7% /sys/firmware/efi/efivars
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/vda2                          2.0G  124M  1.7G   7% /boot
+tmpfs                              814M     0  814M   0% /tmp
+/dev/vda1                          1.1G  6.6M  1.1G   1% /boot/efi
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none                               1.0M     0  1.0M   0% /run/credentials/serial-getty@ttyAMA0.service
+none                               1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs                              163M  8.0K  163M   1% /run/user/1000
+
+=== bash tool: largest (/var/log) ===
+17M	/var/log/journal/09dbc4e25ad64b13a86dc4f1aaa5d0cc/system@00065fd09c201748-c7165250797c055e.journal~
+8.1M	/var/log/journal/09dbc4e25ad64b13a86dc4f1aaa5d0cc/user-1000@00066017e1296ecc-f1a9afb5d93c5394.journal~
+8.1M	/var/log/journal/09dbc4e25ad64b13a86dc4f1aaa5d0cc/user-1000@000660164124ffbc-ac4341663cfc2d24.journal~
+8.1M	/var/log/journal/09dbc4e25ad64b13a86dc4f1aaa5d0cc/user-1000@00065fd09d02e43a-26f58e335e8b5935.journal~
+8.1M	/var/log/journal/09dbc4e25ad64b13a86dc4f1aaa5d0cc/user-1000.journal
+8.1M	/var/log/journal/09dbc4e25ad64b13a86dc4f1aaa5d0cc/system@000660dfa6b9eeea-e7926c442aa32611.journal~
+8.1M	/var/log/journal/09dbc4e25ad64b13a86dc4f1aaa5d0cc/system@000660d827d05f07-8f9c5126bb8c44d1.journal~
+8.1M	/var/log/journal/09dbc4e25ad64b13a86dc4f1aaa5d0cc/system@00066017e063fec4-418fc8c201900d85.journal~
+8.1M	/var/log/journal/09dbc4e25ad64b13a86dc4f1aaa5d0cc/system@000660163f569325-7a318cca0a57ec94.journal~
+8.1M	/var/log/journal/09dbc4e25ad64b13a86dc4f1aaa5d0cc/system.journal
+
+=== bash tool: log ===
+Dec 20 02:20:16 lab01-ubuntu systemd[1525]: Reached target basic.target - Basic System.
+Dec 20 02:20:16 lab01-ubuntu systemd[1525]: Reached target default.target - Main User Target.
+Dec 20 02:20:16 lab01-ubuntu systemd[1525]: Startup finished in 134ms.
+Dec 20 02:20:16 lab01-ubuntu systemd[1]: Started user@1000.service - User Manager for UID 1000.
+Dec 20 02:20:16 lab01-ubuntu systemd[1]: Started session-2.scope - Session 2 of User aubakirova7.
+Dec 20 02:26:00 lab01-ubuntu systemd[1525]: launchpadlib-cache-clean.service - Clean up old files in the Launchpadlib cache skipped, unmet condition check ConditionPathExists=/home/aubakirova7/.launchpadlib/api.launchpad.net/cache
+Dec 20 02:27:10 lab01-ubuntu systemd[1]: sshd-keygen.service - Generate sshd host keys on first boot skipped, unmet condition check ConditionFirstBoot=yes
+Dec 20 02:27:10 lab01-ubuntu systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Dec 20 02:27:10 lab01-ubuntu systemd[1]: Starting systemd-tmpfiles-clean.service - Cleanup of Temporary Directories...
+Dec 20 02:27:10 lab01-ubuntu systemd[1]: systemd-tmpfiles-clean.service: Deactivated successfully.
+Dec 20 02:27:10 lab01-ubuntu systemd[1]: Finished systemd-tmpfiles-clean.service - Cleanup of Temporary Directories.
+Dec 20 02:27:10 lab01-ubuntu sshd[1615]: Server listening on 0.0.0.0 port 22.
+Dec 20 02:27:10 lab01-ubuntu sshd[1615]: Server listening on :: port 22.
+Dec 20 02:27:10 lab01-ubuntu systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Dec 20 02:27:15 lab01-ubuntu sshd-session[1618]: Accepted password for aubakirova7 from 192.168.64.1 port 50901 ssh2
+Dec 20 02:27:15 lab01-ubuntu sshd-session[1618]: pam_unix(sshd:session): session opened for user aubakirova7(uid=1000) by aubakirova7(uid=0)
+Dec 20 02:27:15 lab01-ubuntu systemd-logind[1050]: New session '4' of user 'aubakirova7' with class 'user' and type 'tty'.
+Dec 20 02:27:15 lab01-ubuntu systemd[1]: Started session-4.scope - Session 4 of User aubakirova7.
+Dec 20 02:28:36 lab01-ubuntu chronyd[1114]: Root distance of 185.125.190.121 (ntp-bootstrap.ubuntu.com) exceeds maxdistance of 3.000 seconds
+Dec 20 02:28:36 lab01-ubuntu chronyd[1114]: Source 185.125.190.121 replaced with 91.189.91.111 (ntp-bootstrap.ubuntu.com)
+
+=== bash tool: users ===

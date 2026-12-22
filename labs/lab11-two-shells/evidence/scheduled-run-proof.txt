@@ -1,0 +1,58 @@
+=== crontab -l ===
+* * * * * /home/aubakirova7/osarch-aubakirova/labs/lab11-two-shells/scripts/tool.sh disk >> /home/aubakirova7/lab11-cron.log 2>&1
+
+=== ~/lab11-cron.log ===
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              326M  1.4M  325M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   30G  6.7G   22G  24% /
+tmpfs                              814M     0  814M   0% /dev/shm
+efivarfs                           256K   17K  240K   7% /sys/firmware/efi/efivars
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/vda2                          2.0G  124M  1.7G   7% /boot
+tmpfs                              814M     0  814M   0% /tmp
+/dev/vda1                          1.1G  6.6M  1.1G   1% /boot/efi
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none                               1.0M     0  1.0M   0% /run/credentials/serial-getty@ttyAMA0.service
+none                               1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs                              163M  8.0K  163M   1% /run/user/1000
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              326M  1.4M  325M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   30G  6.7G   22G  24% /
+tmpfs                              814M     0  814M   0% /dev/shm
+efivarfs                           256K   17K  240K   7% /sys/firmware/efi/efivars
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/vda2                          2.0G  124M  1.7G   7% /boot
+tmpfs                              814M     0  814M   0% /tmp
+/dev/vda1                          1.1G  6.6M  1.1G   1% /boot/efi
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none                               1.0M     0  1.0M   0% /run/credentials/serial-getty@ttyAMA0.service
+none                               1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs                              163M  8.0K  163M   1% /run/user/1000
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              326M  1.4M  325M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   30G  6.7G   22G  24% /
+tmpfs                              814M     0  814M   0% /dev/shm
+efivarfs                           256K   17K  240K   7% /sys/firmware/efi/efivars
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/vda2                          2.0G  124M  1.7G   7% /boot
+tmpfs                              814M     0  814M   0% /tmp
+/dev/vda1                          1.1G  6.6M  1.1G   1% /boot/efi
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none                               1.0M     0  1.0M   0% /run/credentials/serial-getty@ttyAMA0.service
+none                               1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs                              163M  8.0K  163M   1% /run/user/1000
+
+=== cron journal ===
+Dec 20 02:17:01 lab01-ubuntu CRON[1404]: pam_unix(cron:session): session closed for user root
+Dec 22 06:22:01 lab01-ubuntu CRON[8976]: pam_unix(cron:session): session opened for user aubakirova7(uid=1000) by aubakirova7(uid=0)
+Dec 22 06:22:01 lab01-ubuntu CRON[8978]: (aubakirova7) CMD (/home/aubakirova7/osarch-aubakirova/labs/lab11-two-shells/scripts/tool.sh disk >> /home/aubakirova7/lab11-cron.log 2>&1)
+Dec 22 06:22:01 lab01-ubuntu CRON[8976]: pam_unix(cron:session): session closed for user aubakirova7
+Dec 22 06:23:01 lab01-ubuntu CRON[8981]: pam_unix(cron:session): session opened for user aubakirova7(uid=1000) by aubakirova7(uid=0)
+Dec 22 06:23:01 lab01-ubuntu CRON[8983]: (aubakirova7) CMD (/home/aubakirova7/osarch-aubakirova/labs/lab11-two-shells/scripts/tool.sh disk >> /home/aubakirova7/lab11-cron.log 2>&1)
+Dec 22 06:23:01 lab01-ubuntu CRON[8981]: pam_unix(cron:session): session closed for user aubakirova7
+Dec 22 06:24:01 lab01-ubuntu CRON[8987]: pam_unix(cron:session): session opened for user aubakirova7(uid=1000) by aubakirova7(uid=0)
+Dec 22 06:24:01 lab01-ubuntu CRON[8989]: (aubakirova7) CMD (/home/aubakirova7/osarch-aubakirova/labs/lab11-two-shells/scripts/tool.sh disk >> /home/aubakirova7/lab11-cron.log 2>&1)
+Dec 22 06:24:01 lab01-ubuntu CRON[8987]: pam_unix(cron:session): session closed for user aubakirova7

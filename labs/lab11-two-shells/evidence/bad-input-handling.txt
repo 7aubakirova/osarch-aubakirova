@@ -1,0 +1,7 @@
+=== bash bad input: unknown action ===
+error: unknown entry 'bogus'. Use: 1|disk, 2|largest [path], 3|log, or 4|users.
+exit code: 2
+
+=== bash bad input: missing path ===
+error: directory '/no/such/path' does not exist. Provide a valid folder path.
+exit code: 2
