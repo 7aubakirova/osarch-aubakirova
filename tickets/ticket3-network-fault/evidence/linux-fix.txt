@@ -1,0 +1,21 @@
+=== Fix: restore default route ===
+=== Verify ip route ===
+default via 192.168.64.1 dev enp0s1 
+192.168.64.0/24 dev enp0s1 proto kernel scope link src 192.168.64.2 metric 100 
+192.168.64.1 dev enp0s1 proto dhcp scope link src 192.168.64.2 metric 100 
+=== Verify ping 8.8.8.8 ===
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=112 time=83.3 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=112 time=87.2 ms
+
+--- 8.8.8.8 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1002ms
+rtt min/avg/max/mdev = 83.281/85.232/87.184/1.951 ms
+=== Verify ping google.com ===
+PING google.com (173.194.221.139) 56(84) bytes of data.
+64 bytes from lm-in-f139.1e100.net (173.194.221.139): icmp_seq=1 ttl=104 time=96.1 ms
+64 bytes from lm-in-f139.1e100.net (173.194.221.139): icmp_seq=2 ttl=104 time=92.2 ms
+
+--- google.com ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1001ms
+rtt min/avg/max/mdev = 92.244/94.177/96.110/1.933 ms

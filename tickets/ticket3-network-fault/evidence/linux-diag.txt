@@ -1,0 +1,41 @@
+=== ping google.com (symptom) ===
+ping: connect: Network is unreachable
+=== cat /etc/resolv.conf (dead end: check DNS first) ===
+# This is /run/systemd/resolve/stub-resolv.conf managed by man:systemd-resolved(8).
+# Do not edit.
+#
+# This file might be symlinked as /etc/resolv.conf. If you're looking at
+# /etc/resolv.conf and seeing this text, you have followed the symlink.
+#
+# This is a dynamic resolv.conf file for connecting local clients to the
+# internal DNS stub resolver of systemd-resolved. This file lists all
+# configured search domains.
+#
+# Run "resolvectl status" to see details about the uplink DNS servers
+# currently in use.
+#
+# Third party programs should typically not access this file directly, but only
+# through the symlink at /etc/resolv.conf. To manage man:resolv.conf(5) in a
+# different way, replace this symlink by a static file or a different symlink.
+#
+# See man:systemd-resolved.service(8) for details about the supported modes of
+# operation for /etc/resolv.conf.
+
+nameserver 127.0.0.53
+options edns0 trust-ad
+search .
+=== ip addr (dead end: check interface/IP) ===
+2: enp0s1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast state UP group default qlen 1000
+    link/ether ba:86:1a:6c:97:f9 brd ff:ff:ff:ff:ff:ff
+    altname enxba861a6c97f9
+    inet 192.168.64.2/24 metric 100 brd 192.168.64.255 scope global dynamic enp0s1
+       valid_lft 3260sec preferred_lft 3260sec
+    inet6 fdb2:97ba:d76:f3f9:b886:1aff:fe6c:97f9/64 scope global dynamic mngtmpaddr noprefixroute 
+       valid_lft 2591970sec preferred_lft 604770sec
+    inet6 fe80::b886:1aff:fe6c:97f9/64 scope link proto kernel_ll 
+       valid_lft forever preferred_lft forever
+=== ping 8.8.8.8 (rule out DNS) ===
+ping: connect: Network is unreachable
+=== ip route (find root cause) ===
+192.168.64.0/24 dev enp0s1 proto kernel scope link src 192.168.64.2 metric 100 
+192.168.64.1 dev enp0s1 proto dhcp scope link src 192.168.64.2 metric 100 
