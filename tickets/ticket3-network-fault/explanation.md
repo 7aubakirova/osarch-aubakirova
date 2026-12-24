@@ -1,1 +1,2 @@
+Both new computers were still connected to the office network, so the internet itself was not down. One computer had forgotten which exit to use to send information outside our local office network, and the other had a wrong phonebook address saved so it could not look up names of websites or shared locations. I restored the correct settings on both machines, and they can now reach both the network and websites normally again.
 
