@@ -1,0 +1,40 @@
+=== BEFORE FIX: ipconfig /all === 
+   IPv4 Address. . . . . . . . . . . : 192.168.64.4(Preferred) 
+   Default Gateway . . . . . . . . . : 192.168.64.1
+   DNS Servers . . . . . . . . . . . : fe80::8047:15ff:fe6c:4764%12
+                                       192.0.2.1
+=== FIX: reset DNS to DHCP === 
+
+
+Windows IP Configuration
+
+Successfully flushed the DNS Resolver Cache.
+Ping request could not find host ===. Please check the name and try again.
+   IPv4 Address. . . . . . . . . . . : 192.168.64.4(Preferred) 
+   Default Gateway . . . . . . . . . : 192.168.64.1
+   DNS Servers . . . . . . . . . . . : fe80::8047:15ff:fe6c:4764%12
+Non-authoritative answer:
+Server:  UnKnown
+Address:  fe80::8047:15ff:fe6c:4764
+
+Name:    google.com
+Addresses:  2a00:1450:4010:c0a::64
+	  2a00:1450:4010:c0a::66
+	  2a00:1450:4010:c0a::71
+	  2a00:1450:4010:c0a::8a
+	  173.194.221.102
+	  173.194.221.113
+	  173.194.221.138
+	  173.194.221.139
+	  173.194.221.100
+	  173.194.221.101
+
+
+Pinging google.com [173.194.221.102] with 32 bytes of data:
+Reply from 173.194.221.102: bytes=32 time=111ms TTL=103
+Reply from 173.194.221.102: bytes=32 time=102ms TTL=103
+
+Ping statistics for 173.194.221.102:
+    Packets: Sent = 2, Received = 2, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 102ms, Maximum = 111ms, Average = 106ms
