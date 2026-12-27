@@ -52,7 +52,7 @@ Built a portable PowerShell 7 script (`Build-StaffReport.ps1`) with:
 - [output/staff-report.html](output/staff-report.html) — readable HTML report grouped by department with totals and flagged rows section.
 - [evidence/get-help-output.txt](evidence/get-help-output.txt) — proof that `Get-Help .\Build-StaffReport.ps1 -Full` works.
 - [evidence/missing-file-error.txt](evidence/missing-file-error.txt) — proof of clean error message and `Exit code: 1` for a missing input file.
-- [evidence/run-on-another-machine.txt](evidence/run-on-another-machine.txt) — output from running the script on a classmate's machine.
+- [evidence/run-on-another-machine.txt](evidence/run-on-another-machine.txt) — verified on a second machine/OS (macOS `MacBook-Air-Samira`, `pwsh-preview`), as no partner was available before the deadline.
 
 ## 5. What I would do differently
 
