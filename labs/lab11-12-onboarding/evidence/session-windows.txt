@@ -1,0 +1,86 @@
+**********************
+PowerShell transcript start
+Start time: 20261227175443
+Username: WIN-BRC62OO7064\Samira
+RunAs User: WIN-BRC62OO7064\Samira
+Configuration Name: 
+Machine: WIN-BRC62OO7064 (Microsoft Windows NT 10.0.26100.0)
+Host Application: C:\Users\Samira\AppData\Local\Microsoft\WindowsApps\pwsh.exe
+Process ID: 11804
+PSVersion: 7.7.1
+PSEdition: Core
+GitCommitId: 7.7.1
+OS: Microsoft Windows 10.0.26100
+Platform: Win32NT
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1, 6.0, 7.0
+PSRemotingProtocolVersion: 2.4
+SerializationVersion: 1.1.0.1
+WSManStackVersion: 3.0
+**********************
+Transcript started, output file is C:\lab\evidence\session-windows.txt
+PS C:\lab> Get-Help .\scripts\tool.ps1 -Examples
+
+NAME
+    C:\lab\scripts\tool.ps1
+
+SYNOPSIS
+    Small admin tool to inspect machine state and onboard a new employee.
+
+
+    -------------------------- EXAMPLE 1 --------------------------
+
+    PS > .\tool.ps1 -Action Disk
+
+
+
+
+
+
+    -------------------------- EXAMPLE 2 --------------------------
+
+    PS > .\tool.ps1 -Action Check -UserName dabenova
+
+
+
+
+
+
+
+
+PS C:\lab> .\scripts\tool.ps1 -Action Disk
+
+Name           Used (GB)     Free (GB) Provider      Root                                               CurrentLocation
+----           ---------     --------- --------      ----                                               ---------------
+C                  29.90         33.23 FileSystem    C:\                                                            lab
+D                   4.90          0.00 FileSystem    D:\
+E                   0.13          0.00 FileSystem    E:\
+Temp               29.90         33.23 FileSystem    C:\Users\Samira\AppData\Local\Temp\
+Z                  29.90         33.23 FileSystem    \\localhost@9843\DavWWWRoot
+
+PS C:\lab> .\scripts\tool.ps1 -Action Users
+
+PS C:\lab> .\scripts\tool.ps1 -Action Check -UserName $env:USERNAME
+tool.ps1: user name must be 3-16 lowercase letters or digits, got 'Samira'
+PS C:\lab> # Проверка плохих вызовов (везде должен быть exit 2)
+PS C:\lab> .\scripts\tool.ps1 -Action Check; "exit $LASTEXITCODE"
+tool.ps1: give a user name, for example: .\tool.ps1 -Action Check -UserName dabenova
+exit 2
+PS C:\lab> .\scripts\tool.ps1 -Action Check -UserName 1x; "exit $LASTEXITCODE"
+tool.ps1: user name must be 3-16 lowercase letters or digits, got '1x'
+exit 2
+PS C:\lab> # Четыре запуска онбординга из Step 3
+PS C:\lab> .\scripts\tool.ps1 -Action Check -UserName dabenova; "exit $LASTEXITCODE"
+
+exit 2
+PS C:\lab> .\scripts\tool.ps1 -Action NewUser -UserName dabenova
+tool.ps1: account 'dabenova' created in groups Users and staff (password change forced at first logon).
+PS C:\lab> .\scripts\tool.ps1 -Action Check -UserName dabenova
+
+PS C:\lab> .\scripts\tool.ps1 -Action NewUser -UserName dabenova; "exit $LASTEXITCODE"
+tool.ps1: account 'dabenova' already exists - nothing changed.
+exit 3
+PS C:\lab> Stop-Transcript
+**********************
+PowerShell transcript end
+End time: 20261227175501
+**********************
