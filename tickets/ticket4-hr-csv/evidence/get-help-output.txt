@@ -1,0 +1,74 @@
+
+NAME
+    C:\Users\Samira\Desktop\ticket4-hr-csv\Build-StaffReport.ps1
+    
+SYNOPSIS
+    Cleans the HR staff export and builds a report by department.
+    
+    
+SYNTAX
+    C:\Users\Samira\Desktop\ticket4-hr-csv\Build-StaffReport.ps1 [-InputPath] <String> [-OutputDir] <String> [<CommonParameters>]
+    
+    
+DESCRIPTION
+    Imports a UTF-8 HR staff CSV file, trims and normalises names, emails,
+    department names, and hire dates (ISO yyyy-MM-dd), removes duplicate records
+    by normalised email address, flags unrepairable records without dropping
+    them, prints a summary to the console, and exports both a clean CSV
+    (staff-clean.csv) and a readable HTML report (staff-report.html) grouped
+    by department.
+    
+
+PARAMETERS
+    -InputPath <String>
+        Path to the source HR CSV file.
+        
+        Required?                    true
+        Position?                    1
+        Default value                
+        Accept pipeline input?       false
+        Aliases                      
+        Accept wildcard characters?  false
+        
+    -OutputDir <String>
+        Directory where staff-clean.csv and staff-report.html will be written.
+        
+        Required?                    true
+        Position?                    2
+        Default value                
+        Accept pipeline input?       false
+        Aliases                      
+        Accept wildcard characters?  false
+        
+    <CommonParameters>
+        This cmdlet supports the common parameters: Verbose, Debug,
+        ErrorAction, ErrorVariable, WarningAction, WarningVariable,
+        OutBuffer, PipelineVariable, and OutVariable. For more information, see
+        about_CommonParameters (https://go.microsoft.com/fwlink/?LinkID=113216). 
+    
+INPUTS
+    
+OUTPUTS
+    
+    -------------------------- EXAMPLE 1 --------------------------
+    
+    PS > .\Build-StaffReport.ps1 -InputPath .\input\staff-raw.csv -OutputDir .\output
+    
+    
+    
+    
+    
+    
+    -------------------------- EXAMPLE 2 --------------------------
+    
+    PS > Get-Help .\Build-StaffReport.ps1 -Full
+    
+    
+    
+    
+    
+    
+    
+RELATED LINKS
+
+
