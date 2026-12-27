@@ -1,0 +1,111 @@
+Script started on 2026-12-24 07:38:24+00:00 [TERM="xterm-256color" TTY="/dev/pts/1" COLUMNS="120" LINES="30"]
+[?2004h]0;aubakirova7@lab01-ubuntu: ~/osarch-aubakirova/labs/lab11-12-onboarding[01;32maubakirova7@lab01-ubuntu[00m:[01;34m~/osarch-aubakirova/labs/lab11-12-onboarding[00m$ [7m./scripts/tool.sh[27m
+[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C./scripts/tool.sh
+[A
+[?2004l=== Admin Tool (bash) ===
+1) disk
+2) users
+3) check
+4) newuser
+Choose an entry [1-4 or name]: 1
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              326M  1.4M  325M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   30G  7.4G   21G  26% /
+tmpfs                              814M     0  814M   0% /dev/shm
+efivarfs                           256K   18K  239K   7% /sys/firmware/efi/efivars
+/dev/vda2                          2.0G  234M  1.6G  13% /boot
+tmpfs                              814M     0  814M   0% /tmp
+/dev/vda1                          1.1G  6.6M  1.1G   1% /boot/efi
+none                               1.0M     0  1.0M   0% /run/credentials/serial-getty@ttyAMA0.service
+none                               1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs                              163M  8.0K  163M   1% /run/user/1000
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+[?2004h]0;aubakirova7@lab01-ubuntu: ~/osarch-aubakirova/labs/lab11-12-onboarding[01;32maubakirova7@lab01-ubuntu[00m:[01;34m~/osarch-aubakirova/labs/lab11-12-onboarding[00m$ [7m./scripts/tool.sh disk[27m
+[7m./scripts/tool.sh users[27m
+[7m./scripts/tool.sh check "$USER"[27m
+[7m./scripts/tool.sh -h[27m
+[7m./scripts/tool.sh dsk; echo "exit $?"[27m
+[7m./scripts/tool.sh check; echo "exit $?"[27m
+[7m./scripts/tool.sh check 1x; echo "exit $?"[27m
+[A[A[A[A[A[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C./scripts/tool.sh disk
+./scripts/tool.sh users
+./scripts/tool.sh check "$USER"
+./scripts/tool.sh -h
+./scripts/tool.sh dsk; echo "exit $?"
+./scripts/tool.sh check; echo "exit $?"
+./scripts/tool.sh check 1x; echo "exit $?"
+[A
+[?2004lFilesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              326M  1.4M  325M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   30G  7.4G   21G  26% /
+tmpfs                              814M     0  814M   0% /dev/shm
+efivarfs                           256K   18K  239K   7% /sys/firmware/efi/efivars
+/dev/vda2                          2.0G  234M  1.6G  13% /boot
+tmpfs                              814M     0  814M   0% /tmp
+/dev/vda1                          1.1G  6.6M  1.1G   1% /boot/efi
+none                               1.0M     0  1.0M   0% /run/credentials/serial-getty@ttyAMA0.service
+none                               1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs                              163M  8.0K  163M   1% /run/user/1000
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+1000     seat0        2026-12-24 06:18
+1000     tty1         2026-12-24 06:18
+uid=1000(aubakirova7) gid=1000(aubakirova7) groups=1000(aubakirova7),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),100(users),101(lxd)
+Usage: ./tool.sh [disk | users | check <user> | newuser <user> | -h]
+  disk            Show disk usage (df -h)
+  users           Show currently logged-on users (who)
+  check <user>    Show one account and its groups (id)
+  newuser <user>  Onboard a new employee (requires sudo)
+  -h              Show this help message
+tool.sh: 'dsk' is not an entry. Use disk, users, check or newuser.
+exit 2
+tool.sh: give a user name, for example: tool.sh check dabenova
+exit 2
+tool.sh: user name must be 3–16 lowercase letters or digits, got '1x'
+exit 2
+[?2004h]0;aubakirova7@lab01-ubuntu: ~/osarch-aubakirova/labs/lab11-12-onboarding[01;32maubakirova7@lab01-ubuntu[00m:[01;34m~/osarch-aubakirova/labs/lab11-12-onboarding[00m$ [7m./scripts/tool.sh check dabenova; echo "exit $?"[27m
+[7msudo ./scripts/tool.sh newuser dabenova[27m
+[7m./scripts/tool.sh check dabenova[27m
+[7mls -ld /home/dabenova[27m
+[7msudo ./scripts/tool.sh newuser dabenova; echo "exit $?"[27m
+[A[A[A[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C./scripts/tool.sh check dabenova; echo "exit $?"
+sudo ./scripts/tool.sh newuser dabenova
+./scripts/tool.sh check dabenova
+ls -ld /home/dabenova
+sudo ./scripts/tool.sh newuser dabenova; echo "exit $?"
+[A
+[?2004lid: 'dabenova': no such user
+exit 1
+[sudo: authenticate] Password: ********        
+sudo: Authentication failed, try again.
+[sudo: authenticate] Password: ************            
+sudo: Authentication failed, try again.
+[sudo: authenticate] Password: **********          
+Set initial password for 'dabenova':
+New password: 
+Retype new password: 
+passwd: password updated successfully
+tool.sh: account 'dabenova' created in group 'staff' (password change forced at first login).
+uid=1001(dabenova) gid=1001(dabenova) groups=1001(dabenova),50(staff)
+drwxr-x--- 2 dabenova dabenova 4096 Dec 24 07:40 [0m[01;34m/home/dabenova[0m
+tool.sh: account 'dabenova' already exists - nothing changed.
+exit 3
+[?2004h]0;aubakirova7@lab01-ubuntu: ~/osarch-aubakirova/labs/lab11-12-onboarding[01;32maubakirova7@lab01-ubuntu[00m:[01;34m~/osarch-aubakirova/labs/lab11-12-onboarding[00m$ [7m./scripts/tool.sh check dabenova[27m
+[7mls -ld /home/dabenova[27m
+[7msudo ./scripts/tool.sh newuser dabenova; echo "exit $?"[27m
+[7mexit[27m
+[A[A[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C./scripts/tool.sh check dabenova
+ls -ld /home/dabenova
+sudo ./scripts/tool.sh newuser dabenova; echo "exit $?"
+exit
+[A
+[?2004luid=1001(dabenova) gid=1001(dabenova) groups=1001(dabenova),50(staff)
+drwxr-x--- 2 dabenova dabenova 4096 Dec 24 07:40 [0m[01;34m/home/dabenova[0m
+tool.sh: account 'dabenova' already exists - nothing changed.
+exit 3
+exit
+
+Script done on 2026-12-24 07:41:42+00:00 [COMMAND_EXIT_CODE="0"]

@@ -1,0 +1,85 @@
+=== Linux crontab -l ===
+* * * * * /home/aubakirova7/osarch-aubakirova/labs/lab11-two-shells/scripts/tool.sh disk >> /home/aubakirova7/lab11-cron.log 2>&1
+* * * * * /home/aubakirova7/osarch-aubakirova/labs/lab11-12-onboarding/scripts/tool.sh disk >> /home/aubakirova7/disk.log 2>&1
+
+=== Linux ~/disk.log ===
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              326M  1.4M  325M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   30G  7.4G   21G  26% /
+tmpfs                              814M     0  814M   0% /dev/shm
+efivarfs                           256K   18K  239K   7% /sys/firmware/efi/efivars
+/dev/vda2                          2.0G  234M  1.6G  13% /boot
+tmpfs                              814M     0  814M   0% /tmp
+/dev/vda1                          1.1G  6.6M  1.1G   1% /boot/efi
+none                               1.0M     0  1.0M   0% /run/credentials/serial-getty@ttyAMA0.service
+none                               1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs                              163M  8.0K  163M   1% /run/user/1000
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              326M  1.4M  325M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   30G  7.4G   21G  26% /
+tmpfs                              814M     0  814M   0% /dev/shm
+efivarfs                           256K   18K  239K   7% /sys/firmware/efi/efivars
+/dev/vda2                          2.0G  234M  1.6G  13% /boot
+tmpfs                              814M     0  814M   0% /tmp
+/dev/vda1                          1.1G  6.6M  1.1G   1% /boot/efi
+none                               1.0M     0  1.0M   0% /run/credentials/serial-getty@ttyAMA0.service
+none                               1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs                              163M  8.0K  163M   1% /run/user/1000
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              326M  1.4M  325M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   30G  7.4G   21G  26% /
+tmpfs                              814M     0  814M   0% /dev/shm
+efivarfs                           256K   18K  239K   7% /sys/firmware/efi/efivars
+/dev/vda2                          2.0G  234M  1.6G  13% /boot
+tmpfs                              814M     0  814M   0% /tmp
+/dev/vda1                          1.1G  6.6M  1.1G   1% /boot/efi
+none                               1.0M     0  1.0M   0% /run/credentials/serial-getty@ttyAMA0.service
+none                               1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs                              163M  8.0K  163M   1% /run/user/1000
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              326M  1.4M  325M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   30G  7.4G   21G  26% /
+tmpfs                              814M     0  814M   0% /dev/shm
+efivarfs                           256K   18K  239K   7% /sys/firmware/efi/efivars
+/dev/vda2                          2.0G  234M  1.6G  13% /boot
+tmpfs                              814M     0  814M   0% /tmp
+/dev/vda1                          1.1G  6.6M  1.1G   1% /boot/efi
+none                               1.0M     0  1.0M   0% /run/credentials/serial-getty@ttyAMA0.service
+none                               1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs                              163M  8.0K  163M   1% /run/user/1000
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+
+
+
+
+
+=== Windows Get-ScheduledTaskInfo Lab11-Disk ===
+TaskName       : Lab11-Disk
+LastRunTime    : 12/27/2026 5:58:59 PM
+LastTaskResult : 0
+
+=== Windows C:\lab\disk.log ===
+Name           Used (GB)     Free (GB) Provider      Root                                               CurrentLocation
+----           ---------     ---------- --------      ----                                               ---------------
+C                  29.92         33.21 FileSystem    C:\                                               WINDOWS\system32
+D                   4.90          0.00 FileSystem    D:\
+E                   0.13          0.00 FileSystem    E:\
+Z                  29.92         33.21 FileSystem    \\localhost@9843\DavWWWRoot
+
+Name           Used (GB)     Free (GB) Provider      Root                                               CurrentLocation
+----           ---------     ---------- --------      ----                                               ---------------
+C                  29.92         33.21 FileSystem    C:\                                               WINDOWS\system32
+D                   4.90          0.00 FileSystem    D:\
+E                   0.13          0.00 FileSystem    E:\
+Z                  29.92         33.21 FileSystem    \\localhost@9843\DavWWWRoot
