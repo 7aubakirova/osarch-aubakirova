@@ -1,0 +1,7 @@
+=== HR Staff Report Summary ===
+Rows in:                  47
+Duplicates removed:       5
+Rows flagged:             4
+Clean records written:    38
+CSV output:               ./output/staff-clean.csv
+HTML report:              /Users/samiraaubakirova/Desktop/test-hr/output/staff-report.html
